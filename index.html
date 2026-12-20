@@ -1,371 +1,59 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Gagan Kumar – SEO Specialist | Technical SEO, AEO & GEO</title>
-  <meta name="description" content="Gagan Kumar is an SEO Specialist with 4+ years of experience in technical SEO, on-page, off-page, local SEO, schema markup and AI search optimization (AEO/GEO).">
-  <link rel="canonical" href="https://gagandeshwal.github.io/">
-  <meta name="google-site-verification" content="kMNBKjW2IF7Ui1FAuf0LLamOLRgLF8D2tx2tUSRqtHk" />
-
-  <!-- Social sharing -->
-  <meta property="og:type" content="profile">
-  <meta property="og:title" content="Gagan Kumar – SEO Specialist">
-  <meta property="og:description" content="Technical SEO, On-Page SEO, Off-Page SEO, local SEO, schema markup and AI search optimization (AEO/GEO).">
-  <meta property="og:url" content="https://gagandeshwal.github.io/">
-  <meta name="theme-color" content="#1a3a6b">
-
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "Gagan Kumar",
-    "jobTitle": "SEO Specialist",
-    "url": "https://gagandeshwal.github.io/",
-    "worksFor": { "@type": "Organization", "name": "DigitalConfex" },
-    "knowsAbout": ["SEO", "Technical SEO", "Local SEO", "Schema Markup", "AEO", "GEO"],
-    "sameAs": ["https://www.linkedin.com/in/iamgagankumar"]
-  }
-  </script>
-
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-
-  <style>
-    :root {
-      --bg: #f6f7f9;
-      --surface: #ffffff;
-      --ink: #172033;
-      --muted: #5b6577;
-      --line: #dfe3ea;
-      --navy: #1a3a6b;
-      --gold: #f5b942;
-      --serp-link: #1a0dab;
-      --serp-url: #1e6b3a;
-      --chip: #eaeff7;
-      --font-head: "Bricolage Grotesque", "Segoe UI", Arial, sans-serif;
-      --font-body: "Public Sans", "Segoe UI", Arial, sans-serif;
-    }
-    @media (prefers-color-scheme: dark) {
-      :root {
-        --bg: #0f1522;
-        --surface: #172033;
-        --ink: #e8ecf4;
-        --muted: #9aa5ba;
-        --line: #2a3550;
-        --navy: #8fb2ee;
-        --serp-link: #9dbcff;
-        --serp-url: #7fd19b;
-        --chip: #212c45;
-      }
-    }
-
-    * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-    body {
-      margin: 0;
-      background: var(--bg);
-      color: var(--ink);
-      font-family: var(--font-body);
-      font-size: 1.0625rem;
-      line-height: 1.65;
-    }
-    a { color: var(--navy); }
-    a:focus-visible, .btn:focus-visible {
-      outline: 3px solid var(--gold);
-      outline-offset: 3px;
-      border-radius: 4px;
-    }
-    .wrap { max-width: 920px; margin: 0 auto; padding: 0 24px; }
-
-    /* Top bar */
-    .topbar { padding: 20px 0; }
-    .topbar .wrap { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; }
-    .brand { font-family: var(--font-head); font-weight: 700; font-size: 1.15rem; color: var(--ink); text-decoration: none; }
-    nav a { margin-left: 22px; text-decoration: none; color: var(--muted); font-weight: 500; font-size: .95rem; }
-    nav a:hover { color: var(--ink); }
-
-    /* Hero: styled as a search result */
-    .hero { padding: 40px 0 56px; }
-    .hero h1 {
-      font-family: var(--font-head);
-      font-size: clamp(2.4rem, 6vw, 3.8rem);
-      line-height: 1.05;
-      letter-spacing: -0.02em;
-      margin: 0 0 14px;
-      max-width: 14ch;
-    }
-    .hero .lead { color: var(--muted); max-width: 52ch; margin: 0 0 32px; font-size: 1.15rem; }
-
-    .serp {
-      background: var(--surface);
-      border: 1px solid var(--line);
-      border-radius: 14px;
-      padding: 22px 24px 26px;
-      max-width: 640px;
-    }
-    .serp-query {
-      display: flex; align-items: center; gap: 10px;
-      border: 1px solid var(--line);
-      border-radius: 999px;
-      padding: 10px 18px;
-      font-size: .98rem;
-      margin-bottom: 22px;
-    }
-    .serp-query svg { flex: none; color: var(--muted); }
-    .serp-url { font-size: .85rem; color: var(--serp-url); margin: 0; }
-    .serp-title {
-      display: inline-block;
-      font-family: Arial, sans-serif;
-      font-size: 1.25rem;
-      line-height: 1.3;
-      color: var(--serp-link);
-      text-decoration: none;
-      margin: 2px 0 6px;
-    }
-    .serp-title:hover { text-decoration: underline; }
-    .serp-desc { margin: 0; font-size: .95rem; color: var(--muted); line-height: 1.55; }
-    .serp-links { display: flex; gap: 20px; flex-wrap: wrap; margin-top: 14px; font-size: .9rem; }
-
-    .cta { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 32px; }
-    .btn {
-      display: inline-block;
-      padding: 12px 22px;
-      border-radius: 8px;
-      font-weight: 600;
-      text-decoration: none;
-      font-size: .98rem;
-    }
-    .btn-primary { background: var(--navy); color: #fff; }
-    @media (prefers-color-scheme: dark) { .btn-primary { color: #0f1522; } }
-    .btn-ghost { border: 1px solid var(--line); color: var(--ink); background: var(--surface); }
-    .btn:hover { filter: brightness(1.08); }
-
-    /* Sections */
-    section { padding: 56px 0; border-top: 1px solid var(--line); }
-    h2 {
-      font-family: var(--font-head);
-      font-size: 1.8rem;
-      letter-spacing: -0.01em;
-      margin: 0 0 28px;
-    }
-    h2::after {
-      content: "";
-      display: block;
-      width: 44px; height: 4px;
-      background: var(--gold);
-      border-radius: 2px;
-      margin-top: 10px;
-    }
-    p { margin: 0 0 1em; }
-
-    /* Results */
-    .results { list-style: none; margin: 0; padding: 0; }
-    .results li {
-      display: grid;
-      grid-template-columns: 190px 1fr;
-      gap: 24px;
-      align-items: baseline;
-      padding: 18px 0;
-      border-bottom: 1px solid var(--line);
-    }
-    .results li:last-child { border-bottom: 0; }
-    .metric { font-family: var(--font-head); font-weight: 700; font-size: 1.9rem; color: var(--navy); line-height: 1.1; }
-    .metric small { display: block; font-family: var(--font-body); font-weight: 400; font-size: .85rem; color: var(--muted); margin-top: 4px; }
-    .results p { margin: 0; }
-
-    /* Experience timeline */
-    .timeline { list-style: none; margin: 0; padding: 0 0 0 26px; border-left: 2px solid var(--line); }
-    .timeline li { position: relative; padding-bottom: 32px; }
-    .timeline li:last-child { padding-bottom: 0; }
-    .timeline li::before {
-      content: "";
-      position: absolute;
-      left: -34px; top: 8px;
-      width: 14px; height: 14px;
-      border-radius: 50%;
-      background: var(--bg);
-      border: 3px solid var(--navy);
-    }
-    .timeline li.current::before { background: var(--gold); border-color: var(--gold); }
-    .role { font-family: var(--font-head); font-weight: 700; font-size: 1.2rem; margin: 0; }
-    .company { color: var(--navy); font-weight: 600; }
-    .dates { color: var(--muted); font-size: .92rem; margin: 2px 0 8px; }
-    .timeline p { margin: 0; color: var(--muted); }
-
-    /* Skills */
-    .skill-groups { display: grid; grid-template-columns: repeat(2, 1fr); gap: 28px 36px; }
-    .skill-groups h3 { font-size: 1rem; margin: 0 0 10px; font-family: var(--font-head); }
-    .chips { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; margin: 0; padding: 0; }
-    .chips li { background: var(--chip); padding: 4px 12px; border-radius: 6px; font-size: .92rem; }
-
-    /* Education + contact */
-    .edu { list-style: none; margin: 0; padding: 0; }
-    .edu li { padding: 10px 0; }
-    .edu strong { display: block; }
-    .edu span { color: var(--muted); }
-
-    footer { padding: 32px 0 48px; color: var(--muted); font-size: .9rem; border-top: 1px solid var(--line); }
-
-    @media (max-width: 640px) {
-      .results li { grid-template-columns: 1fr; gap: 6px; }
-      .skill-groups { grid-template-columns: 1fr; }
-      nav a { margin: 0 16px 0 0; }
-    }
-    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gagan Kumar – SEO Executive | Technical SEO, AEO & GEO</title>
+<meta name="description" content="Gagan Kumar is an SEO Executive with 4+ years of experience in technical SEO, on-page SEO, local SEO, schema markup and AI search optimization (AEO/GEO).">
+<link rel="canonical" href="https://gagandeshwal.github.io/">
+<link rel="stylesheet" href="/style.css">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Gagan Kumar – SEO Executive | Technical SEO, AEO & GEO">
+<meta property="og:description" content="Gagan Kumar is an SEO Executive with 4+ years of experience in technical SEO, on-page SEO, local SEO, schema markup and AI search optimization (AEO/GEO).">
+<meta property="og:url" content="https://gagandeshwal.github.io/">
+<meta property="og:image" content="https://gagandeshwal.github.io/images/gagan-kumar-seo-executive.webp">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Gagan Kumar","alternateName":["Gagan Deshwal"],"jobTitle":"SEO Executive","image":"https://gagandeshwal.github.io/images/gagan-kumar-seo-executive.webp","url":"https://gagandeshwal.github.io/","worksFor":{"@type":"Organization","name":"DigitalConfex"},"alumniOf":[{"@type":"CollegeOrUniversity","name":"Dr. A.P.J. Abdul Kalam Technical University"},{"@type":"CollegeOrUniversity","name":"Ch. Charan Singh University"}],"knowsAbout":["SEO","Technical SEO","Local SEO","Schema Markup","Answer Engine Optimization","Generative Engine Optimization"],"sameAs":["https://www.linkedin.com/in/YOUR-LINKEDIN-ID"]}
+</script>
 </head>
 <body>
-  <div class="topbar">
-    <div class="wrap">
-      <a class="brand" href="#top">Gagan Kumar</a>
-      <nav aria-label="Primary">
-        <a href="#results">Results</a>
-        <a href="#experience">Experience</a>
-        <a href="#skills">Skills</a>
-        <a href="#contact">Contact</a>
-      </nav>
-    </div>
-  </div>
-
-  <header class="hero" id="top">
-    <div class="wrap">
-      <h1>Gagan Kumar</h1>
-      <p class="lead">SEO Specialist with 4+ years of experience in technical, on-page, off-page and local SEO, now focused on getting brands found in AI search.</p>
-
-      <div class="serp" aria-label="Search result preview">
-        <div class="serp-query">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-          <span>gagan kumar seo specialist</span>
-        </div>
-        <p class="serp-url">gagandeshwal.github.io</p>
-        <a class="serp-title" href="#about">Gagan Kumar – SEO Specialist | Technical SEO, AEO &amp; GEO</a>
-        <p class="serp-desc">SEO Executive at DigitalConfex. 20.9K organic clicks and 1.82M impressions in 12 months. Specialist in schema markup, entity SEO and AI search visibility.</p>
-        <div class="serp-links">
-          <a href="#results">Results</a>
-          <a href="#experience">Experience</a>
-          <a href="#skills">Skills</a>
-        </div>
-      </div>
-
-      <div class="cta">
-        <a class="btn btn-primary" href="https://www.linkedin.com/in/iamgagankumar" rel="me">Connect on LinkedIn</a>
-        <a class="btn btn-ghost" href="#results">See the results</a>
-      </div>
-    </div>
-  </header>
-
-  <main>
-    <section id="about">
-      <div class="wrap">
-        <h2>About me</h2>
-        <p>I am an SEO Specialist at DigitalConfex, where I drive organic growth for conference and event marketing. My work covers on-page, off-page, technical and local SEO.</p>
-        <p>Lately I have been focusing on AI search visibility (AEO and GEO), entity SEO and structured data, so that brands are found in Google and cited in AI answers.</p>
-      </div>
-    </section>
-
-    <section id="results">
-      <div class="wrap">
-        <h2>Results</h2>
-        <ul class="results">
-          <li>
-            <div class="metric">20.9K<small>organic clicks</small></div>
-            <p>With 1.82M impressions in 12 months.</p>
-          </li>
-          <li>
-            <div class="metric">8.7K<small>clicks, last 3 months</small></div>
-            <p>With 736K impressions in the same period.</p>
-          </li>
-          <li>
-            <div class="metric">12,810<small>organic users</small></div>
-            <p>Reached within 6 months.</p>
-          </li>
-          <li>
-            <div class="metric">500+<small>organic form leads</small></div>
-            <p>Generated through SEO campaigns for a single event.</p>
-          </li>
-        </ul>
-      </div>
-    </section>
-
-    <section id="experience">
-      <div class="wrap">
-        <h2>Experience</h2>
-        <ol class="timeline">
-          <li class="current">
-            <h3 class="role">SEO Executive</h3>
-            <div class="company">DigitalConfex</div>
-            <div class="dates">Dec 2023 – Present</div>
-            <p>Organic growth for conference and event marketing, including AI search visibility (AEO/GEO), entity SEO and structured data.</p>
-          </li>
-          <li>
-            <h3 class="role">SEO Executive</h3>
-            <div class="company">1Solutions</div>
-            <div class="dates">May 2019 – Feb 2020</div>
-          </li>
-          <li>
-            <h3 class="role">SEO Executive</h3>
-            <div class="company">XED Management Pvt. Ltd.</div>
-            <div class="dates">Nov 2017 – May 2019</div>
-          </li>
-        </ol>
-      </div>
-    </section>
-
-    <section id="skills">
-      <div class="wrap">
-        <h2>Skills</h2>
-        <div class="skill-groups">
-          <div>
-            <h3>Technical</h3>
-            <ul class="chips">
-              <li>Technical SEO</li><li>Core Web Vitals</li><li>Schema Markup</li><li>WordPress SEO</li><li>Rank Math</li>
-            </ul>
-          </div>
-          <div>
-            <h3>Search strategy</h3>
-            <ul class="chips">
-              <li>On-Page SEO</li><li>Off-Page SEO</li><li>Local SEO</li><li>Keyword Research</li>
-            </ul>
-          </div>
-          <div>
-            <h3>AI search</h3>
-            <ul class="chips">
-              <li>AEO</li><li>GEO</li><li>Entity SEO</li><li>Structured data</li>
-            </ul>
-          </div>
-          <div>
-            <h3>Tools</h3>
-            <ul class="chips">
-              <li>Google Search Console</li><li>GA4</li><li>SEMrush</li><li>Ahrefs</li><li>Screaming Frog</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="education">
-      <div class="wrap">
-        <h2>Education</h2>
-        <ul class="edu">
-          <li><strong>MCA</strong><span>Dr. A.P.J. Abdul Kalam Technical University</span></li>
-          <li><strong>BCA</strong><span>Ch. Charan Singh University</span></li>
-        </ul>
-      </div>
-    </section>
-
-    <section id="contact">
-      <div class="wrap">
-        <h2>Contact</h2>
-        <p>Open to conversations about SEO and AI search visibility. The quickest way to reach me is LinkedIn.</p>
-        <a class="btn btn-primary" href="https://www.linkedin.com/in/iamgagankumar" rel="me">Message me on LinkedIn</a>
-      </div>
-    </section>
-  </main>
-
-  <footer>
-    <div class="wrap">© 2026 Gagan Kumar</div>
-  </footer>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="/">Gagan Kumar</a>
+<nav class="site-nav" aria-label="Main">
+<a href="/" aria-current="page">Home</a>
+<a href="/about/">About</a>
+<a href="/case-studies/">Case Studies</a>
+<a href="/blog/">Blog</a>
+<a href="/contact/">Contact</a>
+</nav></div></header>
+<main><div class="wrap">
+<section class="hero hero-grid">
+<div>
+<h1>Gagan Kumar, SEO Executive</h1>
+<p class="lead">I help conference and event websites earn organic traffic and leads through technical SEO, structured data and content built for search and AI answer engines.</p>
+<p><a class="btn" href="/case-studies/">See my results</a></p>
+</div>
+<img class="portrait" src="/images/gagan-kumar-seo-executive.webp" alt="Gagan Kumar, SEO Executive" width="480" height="600" fetchpriority="high">
+</section>
+<div class="stats">
+<div><strong>20.9K</strong><span>organic clicks in 12 months</span></div>
+<div><strong>1.82M</strong><span>impressions in 12 months</span></div>
+<div><strong>12,810</strong><span>organic users in 6 months</span></div>
+<div><strong>500+</strong><span>organic form leads</span></div>
+</div>
+<figure class="shot">
+<img src="/images/search-console-organic-performance.webp" alt="Google Search Console performance report showing 20.9K organic clicks and 1.82M impressions over 12 months" width="1200" height="600" loading="lazy">
+<figcaption>Google Search Console, last 12 months: 20.9K clicks and 1.82M impressions. <a href="/case-studies/">Read the case study</a>.</figcaption>
+</figure>
+<section>
+<h2>What I do</h2>
+<p>Four years of hands-on work across technical, on-page, off-page and local SEO, plus WordPress site management. My current focus is AI search visibility: AEO, GEO, entity SEO and schema.</p>
+<p>Read <a href="/about/">more about me</a>, browse <a href="/case-studies/">case studies</a>, or <a href="/contact/">get in touch</a>.</p>
+</section>
+</div></main>
+<footer class="site-footer"><div class="wrap">
+&copy; 2026 Gagan Kumar, SEO Executive. <a href="/about/">About</a> &middot; <a href="/case-studies/">Case Studies</a> &middot; <a href="/blog/">Blog</a> &middot; <a href="/contact/">Contact</a> &middot; <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-ID" rel="me noopener">LinkedIn</a>
+</div></footer>
 </body>
 </html>
